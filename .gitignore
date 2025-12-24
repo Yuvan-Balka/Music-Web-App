@@ -1,0 +1,7 @@
+# Secrets (NEVER COMMIT)
+music-web-app-backend/serviceAccount.json
+.env
+
+# Node
+node_modules/
+

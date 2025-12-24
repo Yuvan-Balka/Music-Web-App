@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-900 text-white font-sans;
+  }
+}
+@layer components {
+  .btn-primary {
+    @apply bg-purple-500 hover:bg-purple-600 text-white font-semibold py-2 px-5 rounded-full transition-colors duration-200;
+  }
+  .btn-danger {
+    @apply bg-red-500 hover:bg-red-600 text-white font-semibold py-2 px-5 rounded-full transition-colors duration-200;
+  }
+  input[type="text"],
+  input[type="email"],
+  input[type="password"],
+  select {
+    @apply border border-gray-600 bg-gray-800 text-white rounded-lg px-3 py-2 focus:outline-none focus:ring-2 focus:ring-purple-500 transition-all duration-200;
+  }
+}
+/* Tailwind CSS classes for buttons */
+.btn-primary {
+  background-color: #a855f7; /* Purple-500 */
+  color: #ffffff;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #9333ea; /* Purple-600 */
+}
+
+.btn-primary:disabled {
+  background-color: #6b7280; /* Gray-500 */
+  cursor: not-allowed;
+}
+
+.btn-danger {
+  background-color: #ef4444; /* Red-500 */
+  color: #ffffff;
+  font-weight: 500;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background-color: #dc2626; /* Red-600 */
+}
+
+.btn-danger:disabled {
+  background-color: #6b7280; /* Gray-500 */
+  cursor: not-allowed;
+}
